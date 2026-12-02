@@ -1,0 +1,12 @@
+# Runtime credentials: never commit
+rtspv.conf
+
+# Build outputs
+/rtspv
+/ffbuild/
+/FFmpeg-n7.1/
+
+# Temporary probes/screenshots and CI artifacts
+/*.png
+/*.log
+/dist/
